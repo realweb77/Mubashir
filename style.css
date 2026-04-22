@@ -1,0 +1,117 @@
+body {
+    background-color: #0d1117;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+.glitch-text {
+    font-size: 2rem;
+    color: #ff4757;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    20% { transform: translate(-1px, -2px) rotate(-1deg); }
+    40% { transform: translate(-3px, 0px) rotate(1deg); }
+    60% { transform: translate(3px, 2px) rotate(0deg); }
+    80% { transform: translate(-1px, -1px) rotate(1deg); }
+    100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+.profile-card {
+    background: #161b22;
+    padding: 30px;
+    border-radius: 20px;
+    border: 3px solid #30363d;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: scale(1.02);
+    border-color: #58a6ff;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+#friendImg {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ff4757;
+}
+
+.stamp {
+    position: absolute;
+    bottom: 10px;
+    right: -10px;
+    background: #ff4757;
+    padding: 5px 10px;
+    font-weight: bold;
+    transform: rotate(-20deg);
+    font-size: 0.8rem;
+    border: 2px solid white;
+}
+
+.stats {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.stat-box {
+    margin-bottom: 10px;
+}
+
+.bar {
+    background: #30363d;
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.fill {
+    background: #58a6ff;
+    height: 100%;
+    border-radius: 5px;
+}
+
+button {
+    background: #238636;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+#roastText {
+    margin-top: 20px;
+    font-style: italic;
+    color: #8b949e;
+    min-height: 24px;
+}
